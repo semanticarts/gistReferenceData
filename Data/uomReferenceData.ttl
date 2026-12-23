@@ -895,6 +895,12 @@ gistd:_Aspect_average_vacuum_thrust
 	gist:isCategorizedBy gistx:_Discipline_propulsion ;
 	.
 
+gistd:_Aspect_balance
+	a gist:Aspect ; 
+	skos:prefLabel "balance"^^xsd:string ;
+	gist:isCategorizedBy gistx:_Discipline_finance ;
+	.
+
 gistd:_Aspect_base_pay_rate
 	a gist:Aspect ;
 	skos:prefLabel "base pay rate "^^xsd:string ;
